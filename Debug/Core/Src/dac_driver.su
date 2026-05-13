@@ -1,0 +1,3 @@
+../Core/Src/dac_driver.c:6:6:DAC_Setup	24	static
+../Core/Src/dac_driver.c:63:6:DAC_PlayNote	32	static
+../Core/Src/dac_driver.c:108:6:PlayWithLight	16	static
